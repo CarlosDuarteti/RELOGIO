@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <title>Relógio</title>
+</head>
+<body>
+    <h1 class="titulo">Projeto Relógio Web</h1>
+        <!-- Abre o bloco com mensagem do alrme disparado -->
+        <div id="videoContainer">
+            <p>🔔 Alarme Tocando! Clique para abrir o vídeo.</p>
+            <button>▶️ Abrir Vídeo</button>
+            
+        </div>
+    <div class="relogio">
+        <div>
+            <span id="horas">00</span>
+            <span class="tempo">Horas</span>
+        </div>
+        <div>
+            <span id="minutos">00</span>
+            <span class="tempo">Minutos</span>
+        </div>
+        <div>
+            <span id="segundos">00</span>
+            <span class="tempo">Segundos</span>
+        </div>
+    </div>
+    <!-- Definir a configuração do alarme do relógio -->
+    <div class="alarme-area">
+        <input type="time" id="alarmeHora">
+        <div>
+            <button onclick="definirAlarme(document.getElementById('alarmeHora').value)">Definir Alarme</button>
+            <button onclick="cancelarAlarme">Cancelar Alarme</button>
+        </div>
+        <p id="mensagemAlarme"></p>
+        <p id="contagemRegressiva "></p>
+        <audio src="alarme.mp3" type="audio/mp3"></audio>
+    </div>
+</body>
+</html>
